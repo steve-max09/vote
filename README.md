@@ -6,7 +6,10 @@
 - Accès Internet
 
 1. Placer les fichiers du présent dossier sur le serveur cible.
-2. Exécuter la commande suivante:
+
+2. Renommer le fichier .env.example en .env et modifier les variables APP_DATABASE_USER et APP_DATABASE_PASSWORD.
+
+3. Exécuter la commande suivante:
 
 ```
 docker compose up --build
